@@ -1,1 +1,3 @@
-## Side Guide
+## Set Up
+
+## Lesson Guides
